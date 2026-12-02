@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열리도록 파일을 저장해 두는 서비스 워커
-const CACHE = 'eat-wear-v22';
+const CACHE = 'eat-wear-v23';
 const CACHE_PREFIX = 'eat-wear-';   // 이 앱의 캐시만 정리한다 (같은 기기의 다른 앱 캐시는 건드리지 않는다)
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/style.css', 'fonts/Jua.woff2', 'libs/confetti.js',
@@ -13,7 +13,7 @@ const FILES = [
   'images/cake.webp', 'images/candy.webp', 'images/cap.webp', 'images/carrot.webp', 'images/cheese.webp', 'images/cherries.webp',
   'images/chestnut.webp', 'images/chocolate.webp', 'images/chopsticks.webp', 'images/clothes.webp', 'images/coat.webp', 'images/coconut.webp',
   'images/cookie.webp', 'images/corn.webp', 'images/crescentmoon.webp', 'images/croissant.webp', 'images/cucumber.webp', 'images/curryrice.webp',
-  'images/donut.webp', 'images/dress.webp', 'images/dumpling.webp', 'images/egg.webp', 'images/eggplant.webp', 'images/elephant.webp',
+  'images/donut.webp', 'images/dress.webp', 'images/dumpling.webp', 'images/egg.webp', 'images/eggplant.webp', 'images/elephant.webp', 'images/rabbit-sleepy.webp',
   'images/fishcake.webp', 'images/friedshrimp.webp', 'images/garlic.webp', 'images/ginger.webp', 'images/girl.webp', 'images/glasses.webp',
   'images/gloves.webp', 'images/grapes.webp', 'images/greencircle.webp', 'images/halfmoon.webp', 'images/hamburger.webp', 'images/herb.webp',
   'images/honey.webp', 'images/hotdog.webp', 'images/hotdrink.webp', 'images/icecream.webp', 'images/jeans.webp', 'images/juice.webp',
